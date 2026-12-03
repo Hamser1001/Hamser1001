@@ -48,6 +48,8 @@ I’m currently deepening my skills in full-stack web development, turning ideas
   &nbsp;
   <img alt="Express.js" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" />
   &nbsp;
+  <img alt="MongoDB" width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
+  &nbsp;
 </p> 
 
 
